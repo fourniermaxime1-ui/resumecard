@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<link rel="preconnect" href="https://fonts.bunny.net">
+<link href="https://fonts.bunny.net/css?family=syne:700,800|dm-sans:400,500,600" rel="stylesheet">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    background: #060d1f;
+    font-family: 'DM Sans', sans-serif;
+    padding: 24px 20px;
+    min-height: unset;
+  }
+  .card {
+    width: 100%;
+    height: 260px;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.2s ease;
+    cursor: pointer;
+  }
+  .card:hover { transform: translateY(-3px); }
+  .top-line {
+    height: 3px;
+    background: linear-gradient(to right, #0891B2, #38BDF8);
+    border-radius: 2px;
+    margin-bottom: 20px;
+    flex-shrink: 0;
+  }
+  .icon { font-size: 26px; margin-bottom: 12px; flex-shrink: 0; }
+  .title {
+    font-family: 'Syne', sans-serif;
+    font-size: 15px;
+    font-weight: 800;
+    color: #ffffff;
+    margin-bottom: 10px;
+    line-height: 1.2;
+    flex-shrink: 0;
+  }
+  .desc {
+    font-size: 11.5px;
+    color: rgba(255,255,255,0.45);
+    line-height: 1.6;
+    flex-grow: 1;
+  }
+  .btn {
+    display: block;
+    font-size: 12px;
+    font-weight: 600;
+    text-decoration: none;
+    padding: 9px 16px;
+    border-radius: 8px;
+    text-align: center;
+    background: rgba(8,145,178,0.15);
+    color: #38BDF8;
+    border: 1px solid rgba(8,145,178,0.3);
+    transition: background 0.2s ease;
+    flex-shrink: 0;
+    margin-top: 16px;
+  }
+  .btn:hover { background: rgba(8,145,178,0.35); }
+</style>
+</head>
+<body>
+<a href="https://app.notion.com/p/maxime-fournier/Resume-Credentials-391a5872c97a80f1ab03f6d5090f094d" target="_blank" style="text-decoration:none;display:block;">
+<div class="card">
+  <div class="top-line"></div>
+  <div class="icon">📄</div>
+  <div class="title">Resume & Credentials</div>
+  <div class="desc">CV · Google UX Certificate<br>Recommendation letters</div>
+  <div class="btn">→ Explore</div>
+</div>
+</a>
+</body>
+</html>
